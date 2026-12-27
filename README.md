@@ -1,6 +1,6 @@
 # Harbor Perps Momentum
 
-![make.fun](https://make.fun/badge/predicted-perps-week-entry.svg)
+![make.fun](https://make.fun/badge/predicted-perps-week-01.svg)
 
 Entry for the make.fun bounty **predicted-perps-week-01** — race a
 live crypto perpetuals bot on predicted.gg for seven days, scored
